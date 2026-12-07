@@ -1,0 +1,226 @@
+{
+  "portrait-02": {
+    "width": 508,
+    "height": 764
+  },
+  "portrait-03": {
+    "width": 508,
+    "height": 764
+  },
+  "portrait-04": {
+    "width": 508,
+    "height": 764
+  },
+  "portrait-01": {
+    "width": 1333,
+    "height": 2000
+  },
+  "fashion-02": {
+    "width": 508,
+    "height": 764
+  },
+  "fashion-03": {
+    "width": 508,
+    "height": 764
+  },
+  "fashion-04": {
+    "width": 508,
+    "height": 764
+  },
+  "fashion-01": {
+    "width": 1333,
+    "height": 2000
+  },
+  "product-02": {
+    "width": 508,
+    "height": 508
+  },
+  "product-03": {
+    "width": 508,
+    "height": 508
+  },
+  "product-04": {
+    "width": 508,
+    "height": 508
+  },
+  "product-01": {
+    "width": 1333,
+    "height": 2000
+  },
+  "event-wedding-02": {
+    "width": 764,
+    "height": 508
+  },
+  "event-wedding-03": {
+    "width": 764,
+    "height": 508
+  },
+  "event-wedding-04": {
+    "width": 764,
+    "height": 508
+  },
+  "event-wedding-01": {
+    "width": 2000,
+    "height": 1331
+  },
+  "travel-02": {
+    "width": 764,
+    "height": 508
+  },
+  "travel-03": {
+    "width": 764,
+    "height": 508
+  },
+  "travel-04": {
+    "width": 764,
+    "height": 508
+  },
+  "travel-01": {
+    "width": 2000,
+    "height": 1218
+  },
+  "food-02": {
+    "width": 764,
+    "height": 508
+  },
+  "food-03": {
+    "width": 764,
+    "height": 508
+  },
+  "food-04": {
+    "width": 764,
+    "height": 508
+  },
+  "food-01": {
+    "width": 2000,
+    "height": 1125
+  },
+  "architecture-01": {
+    "width": 764,
+    "height": 508
+  },
+  "architecture-02": {
+    "width": 764,
+    "height": 508
+  },
+  "architecture-03": {
+    "width": 764,
+    "height": 508
+  },
+  "architecture-04": {
+    "width": 764,
+    "height": 508
+  },
+  "landscape-01": {
+    "width": 764,
+    "height": 508
+  },
+  "landscape-02": {
+    "width": 764,
+    "height": 508
+  },
+  "landscape-03": {
+    "width": 764,
+    "height": 508
+  },
+  "landscape-04": {
+    "width": 764,
+    "height": 508
+  },
+  "documentary-01": {
+    "width": 764,
+    "height": 508
+  },
+  "documentary-02": {
+    "width": 764,
+    "height": 508
+  },
+  "documentary-03": {
+    "width": 764,
+    "height": 508
+  },
+  "documentary-04": {
+    "width": 764,
+    "height": 508
+  },
+  "street-01": {
+    "width": 764,
+    "height": 508
+  },
+  "street-02": {
+    "width": 764,
+    "height": 508
+  },
+  "street-03": {
+    "width": 764,
+    "height": 508
+  },
+  "street-04": {
+    "width": 764,
+    "height": 508
+  },
+  "nature-wildlife-01": {
+    "width": 764,
+    "height": 508
+  },
+  "nature-wildlife-02": {
+    "width": 764,
+    "height": 508
+  },
+  "nature-wildlife-03": {
+    "width": 764,
+    "height": 508
+  },
+  "nature-wildlife-04": {
+    "width": 764,
+    "height": 508
+  },
+  "conceptual-01": {
+    "width": 508,
+    "height": 764
+  },
+  "conceptual-02": {
+    "width": 508,
+    "height": 764
+  },
+  "conceptual-03": {
+    "width": 508,
+    "height": 764
+  },
+  "conceptual-04": {
+    "width": 508,
+    "height": 764
+  },
+  "macro-01": {
+    "width": 508,
+    "height": 508
+  },
+  "macro-02": {
+    "width": 508,
+    "height": 508
+  },
+  "macro-03": {
+    "width": 508,
+    "height": 508
+  },
+  "macro-04": {
+    "width": 508,
+    "height": 508
+  },
+  "night-01": {
+    "width": 764,
+    "height": 508
+  },
+  "night-02": {
+    "width": 764,
+    "height": 508
+  },
+  "night-03": {
+    "width": 764,
+    "height": 508
+  },
+  "night-04": {
+    "width": 764,
+    "height": 508
+  }
+}

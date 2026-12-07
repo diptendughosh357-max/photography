@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-basalt: #0B1013;
+  --color-bone: #E8F3F6;
+  --color-glacier: #1BA6CD;
+  --color-orange: #FF6A1F;
+  --font-sans: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Bodoni Moda", Georgia, serif;
+  --font-mono: "Space Mono", "SFMono-Regular", Consolas, monospace;
+}
+
+html {
+  background: #0B1013;
+  color-scheme: dark;
+  scroll-behavior: smooth;
+  scrollbar-color: #3a4449 #0B1013;
+  scrollbar-width: thin;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: clip;
+  background: #0B1013;
+  color: #E8F3F6;
+  font-family: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  font-synthesis: style;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  background-color: #11191d;
+}
+
+::selection {
+  background: #FF6A1F;
+  color: #0B1013;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #FF6A1F;
+  outline-offset: 4px;
+}
+
+.masonry-grid {
+  column-count: 1;
+  column-gap: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .masonry-grid {
+    column-count: 2;
+  }
+}
+
+@media (min-width: 1100px) {
+  .masonry-grid {
+    column-count: 3;
+    column-gap: 2rem;
+  }
+
+  .masonry-grid.masonry-grid--two {
+    column-count: 2;
+    column-gap: 2.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
